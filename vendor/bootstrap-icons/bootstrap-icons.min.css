@@ -1,0 +1,5 @@
+/* Bootstrap Icons-compatible local subset for stage 1. */
+.bi{display:inline-block;line-height:1;font-style:normal}
+.bi-calendar3::before{content:"▦"}.bi-geo-alt::before{content:"●"}.bi-arrow-right::before{content:"→"}
+.bi-calendar2-week::before{content:"▦"}.bi-music-note-beamed::before{content:"♪"}.bi-people::before{content:"♙"}
+.bi-chevron-down::before{content:"⌄"}.bi-arrow-up::before{content:"↑"}

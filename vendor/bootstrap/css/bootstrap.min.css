@@ -1,0 +1,7 @@
+/* Bootstrap-compatible local utility subset for stage 1.
+   Replace with the official bootstrap.min.css package when available. */
+.container{width:100%;margin-right:auto;margin-left:auto;padding-right:0;padding-left:0}
+@media(min-width:576px){.container{max-width:540px}}
+@media(min-width:768px){.container{max-width:720px}}
+@media(min-width:992px){.container{max-width:960px}}
+@media(min-width:1200px){.container{max-width:1140px}}

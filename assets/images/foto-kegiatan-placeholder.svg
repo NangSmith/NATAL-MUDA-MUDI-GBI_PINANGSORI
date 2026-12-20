@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#EAE4D4"/>
+  <circle cx="610" cy="145" r="58" fill="#D9B66F" opacity=".28"/>
+  <path d="M0 470L210 290l120 105 120-156 350 300v61H0z" fill="#173B32" opacity=".16"/>
+  <g fill="#173B32">
+    <circle cx="400" cy="205" r="58" opacity=".72"/>
+    <path d="M300 430c12-92 58-138 100-138s88 46 100 138z"/>
+  </g>
+  <g fill="#9E3038" opacity=".7">
+    <rect x="126" y="368" width="190" height="14" rx="7"/>
+    <rect x="484" y="368" width="190" height="14" rx="7"/>
+  </g>
+  <text x="400" y="520" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#173B32">Foto Kegiatan Muda-Mudi</text>
+</svg>
