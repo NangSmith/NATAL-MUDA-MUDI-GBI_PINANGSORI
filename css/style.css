@@ -312,9 +312,8 @@ img { max-width: 100%; }
 .schedule-cta-inner > p { max-width:520px; margin:0; font-family:var(--serif); font-size:32px; }
 .schedule-cta-inner > div { display:flex; gap:10px; }
 .schedule-list-general { padding:0; list-style:none; }
-.schedule-list-general > li { position:relative; display:block; padding-left:22px; }
-.schedule-list-general > li::before { position:absolute; top:19px; left:0; color:var(--red); content:"◆"; font-size:12px; }
-.schedule-list-closing > li::before { content:"➤"; font-size:13px; }
+.schedule-list-general > li { position:static; display:block; padding-left:0; }
+.schedule-list-general > li::before { display:none; content:none; }
 .schedule-subgroup .schedule-name { display:block; }
 .schedule-subpoints { margin:8px 0 0; padding:0; list-style:none; border:0; }
 .schedule-subpoints li { position:relative; display:block; margin:0; padding:5px 0 5px 20px; border:0; }
