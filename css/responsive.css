@@ -35,6 +35,7 @@
     .eyebrow { margin-bottom:16px; }
     .hero h1 { font-size:clamp(62px,19vw,82px); line-height:.78; }
     .hero h1 em { margin-left:38px; }
+    .hero h1 small { margin-left:40px; }
     .hero-theme { margin:22px 0 12px 40px; font-size:20px; }
     .hero-verse { margin-left:40px; }
     .hero-verse p { font-size:18px; }
@@ -69,6 +70,25 @@
     .schedule-hero::after { right:6%; top:90px; width:68px; height:68px; }
     .schedule-hero-inner h1 { font-size:48px; }
     .schedule-content { padding:48px 0 72px; }
+    .songs-content { padding:48px 0 72px; }
+    .song-list { grid-template-columns:1fr; gap:12px; }
+    .songs-intro h2 { font-size:34px; }
+    .song-summary { min-height:88px; padding:16px; }
+    .song-title { font-size:20px; }
+    .song-lyrics { padding:14px 16px 18px; }
+    .gallery-blessing { padding:36px 0 10px; }
+    .gallery-blessing-card { padding:36px 22px; }
+    .gallery-blessing-card h2 { font-size:34px; }
+    .gallery-blessing-card blockquote p { font-size:17px; }
+    .gallery-leaf { font-size:58px; }
+    .gallery-leaf-left { left:12px; }
+    .gallery-leaf-right { right:12px; }
+    .gallery-content { padding:28px 0 72px; }
+    .gallery-photo { padding:8px; }
+    .gallery-photo-frame { padding:6px; }
+    .gallery-photo-ornament { min-height:30px; gap:10px; font-size:16px; }
+    .gallery-photo-ornament span:first-child,.gallery-photo-ornament span:last-child { font-size:22px; }
+    .gallery-photo figcaption strong { font-size:18px; }
     .schedule-layout { grid-template-columns:1fr; gap:24px; }
     .schedule-nav { position:relative; top:auto; display:grid; grid-template-columns:repeat(4,1fr); border:1px solid rgba(23,59,50,.12); border-radius:4px; }
     .schedule-nav a { min-height:64px; justify-content:center; flex-direction:column; gap:2px; border:0; border-right:1px solid rgba(23,59,50,.10); text-align:center; font-size:9px; }
@@ -83,6 +103,7 @@
     .hero { min-height:760px; }
     .hero h1 { font-size:64px; }
     .hero h1 em { margin-left:22px; }
+    .hero h1 small { margin-left:22px; font-size:10px; }
     .hero-theme, .hero-verse, .event-details, .hero-actions, .countdown-wrap { margin-left:22px; }
     .event-details { flex-direction:column; gap:8px; }
     .detail-icon { width:34px; height:34px; }
@@ -105,14 +126,14 @@
     .schedule-nav a span { font-size:17px; }
     .schedule-heading > span { width:46px; height:46px; flex-basis:46px; }
     .schedule-heading h2 { font-size:30px; }
-    .schedule-list li { grid-template-columns:64px 1fr; gap:12px; padding:16px 4px 16px 0; }
-    .schedule-time { min-width:60px; }
+    .schedule-list > li { padding:16px 4px 16px 2px; }
+    .schedule-list { padding-left:1.75rem; }
     .schedule-name strong { font-size:18px; }
     .schedule-cta-inner > p { font-size:26px; }
     .schedule-cta-inner > div { width:100%; flex-direction:column; }
     .schedule-cta-inner .btn-primary,.schedule-cta-inner .btn-secondary { width:100%; }
-    .schedule-list li.schedule-list-flat { padding:14px 12px 14px 76px; }
-    .schedule-subgroup { padding-left:76px !important; }
+    .schedule-list-general { padding-left:0; }
+    .schedule-subnumbered { padding-left:1.4rem; }
 }
 @media (max-height: 700px) and (min-width:769px) {
     .hero { min-height:680px; }

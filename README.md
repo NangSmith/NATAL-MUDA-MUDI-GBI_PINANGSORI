@@ -346,11 +346,72 @@ Cara ini memudahkan pembaruan otomatis:
 
 Setiap kali ada `git push`, Netlify dapat melakukan deploy ulang secara otomatis.
 
+## Memperbarui Website yang Sudah Online
+
+Panduan ini untuk memperbarui website yang sudah memiliki alamat publik. Jangan membuat website atau situs hosting baru jika alamat lama masih akan digunakan.
+
+### 1. Perbarui dan uji file lokal
+
+1. Buka folder project `NATAL_GBI2026` di VS Code.
+2. Ubah file yang diperlukan, lalu simpan.
+3. Jalankan Apache dari XAMPP dan buka `http://localhost/NATAL_GBI2026/`.
+4. Periksa halaman, tautan, gambar, dan tampilan ponsel sebelum menerbitkan pembaruan.
+
+### 2. Terbitkan pembaruan
+
+#### Jika website menggunakan GitHub Pages
+
+Buka terminal VS Code di folder project dan periksa remote:
+
+```powershell
+git remote -v
+```
+
+Jika repository sudah terhubung, terbitkan perubahan dengan:
+
+```powershell
+git status
+git add .
+git commit -m "Perbarui website Natal"
+git push
+```
+
+Jika `git remote -v` tidak menampilkan remote, hubungkan repository terlebih dahulu. Ganti URL contoh dengan URL repository milik Anda:
+
+```powershell
+git remote add origin https://github.com/NAMA-PENGGUNA/nama-repository.git
+git push -u origin main
+```
+
+Tunggu proses GitHub Pages selesai, lalu buka kembali URL publik yang sama.
+
+#### Jika Netlify terhubung ke GitHub
+
+1. Ikuti langkah GitHub di atas untuk mengirim perubahan dengan `git push`.
+2. Buka dashboard Netlify dan pilih situs yang sudah ada.
+3. Buka **Deploys** untuk melihat status deploy terbaru.
+4. Setelah status deploy berhasil, periksa URL situs yang sama.
+
+#### Jika Netlify diperbarui secara manual
+
+1. Buka dashboard Netlify dan pilih situs yang sudah ada.
+2. Buka **Deploys**.
+3. Unggah ulang folder project yang berisi `index.html` di tingkat teratas melalui area deploy manual.
+4. Tunggu deploy selesai, lalu periksa URL situs tersebut.
+
+### 3. Periksa URL dan lanjutkan ke QR
+
+Pastikan website dapat dibuka melalui alamat publik `https://...`, bukan `localhost`. Jika alamat publik tidak berubah, QR lama tetap menuju website yang sudah diperbarui; tidak perlu membuat QR baru. Jika alamat publik berubah, buat QR baru atau gunakan URL redirect tetap.
+
+Setelah pembaruan berhasil, lanjutkan ke [panduan membuat QR Code](#membuat-qr-code).
+
 ## Membuat QR Code
 
 ### Persiapan URL
 
 Gunakan URL publik yang sudah dapat dibuka, bukan alamat `localhost`.
+
+QR Code adalah barcode yang dapat dipindai kamera ponsel untuk membuka URL website.
 
 Contoh URL Netlify:
 
@@ -421,15 +482,7 @@ QR harus mengarah ke alamat shortener agar alamat tujuan dapat diganti pada masa
 
 ## Melakukan Perubahan Setelah Hosting
 
-1. Ubah file lokal melalui VS Code.
-2. Jalankan dan uji melalui XAMPP.
-3. Simpan perubahan.
-4. Unggah ulang ke Netlify atau GitHub.
-5. Buka website dengan mode penyegar paksa:
-
-```text
-Ctrl + F5
-```
+Ikuti [Tutorial Memperbarui Website yang Sudah Online](#memperbarui-website-yang-sudah-online). Setelah deploy selesai, jika URL tidak berubah, QR Code lama tetap dapat digunakan. Untuk membuat atau menguji QR, ikuti [panduan membuat QR Code](#membuat-qr-code).
 
 ## Troubleshooting
 

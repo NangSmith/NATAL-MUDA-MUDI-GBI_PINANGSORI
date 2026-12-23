@@ -3,14 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galeri</title>
+    <meta name="theme-color" content="#173B32">
+    <meta name="description" content="Galeri kegiatan Muda-Mudi GBI Pinang Sori.">
+    <title>Galeri — Natal Muda-Mudi GBI Pinang Sori</title>
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../vendor/bootstrap-icons/bootstrap-icons.min.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
 </head>
-<body>
-    <main>
-        <h1>Galeri</h1>
+<body class="inner-page gallery-page">
+    <div class="page-loader" id="pageLoader" aria-label="Memuat halaman"><div class="loader-mark"><span>✦</span></div></div>
+    <a class="skip-link" href="#mainContent">Lewati ke konten utama</a>
+
+    <header class="site-header inner-header scrolled" id="siteHeader">
+        <nav class="navbar" aria-label="Navigasi utama">
+            <div class="container nav-shell">
+                <a class="brand" href="../index.html" aria-label="Kembali ke halaman utama">
+                    <span class="brand-mark" aria-hidden="true">✦</span>
+                    <span class="brand-copy"><strong>GBI Pinang Sori</strong><small>Muda-Mudi</small></span>
+                </a>
+                <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <div class="nav-menu" id="navMenu">
+                    <a class="nav-link" href="../index.html">Beranda</a>
+                    <a class="nav-link" href="tata-acara.html">Tata Acara</a>
+                    <a class="nav-link" href="lagu-pujian.html">Lagu</a>
+                    <a class="nav-link active" href="galeri.html" aria-current="page">Galeri</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="mainContent">
+        <section class="schedule-hero" aria-labelledby="galleryTitle">
+            <div class="schedule-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="container schedule-hero-inner">
+                <p class="page-kicker">KENANGAN BERSAMA</p>
+                <h1 id="galleryTitle">Galeri <em>Kegiatan</em></h1>
+                <p>Muda-Mudi GBI Pinang Sori</p>
+            </div>
+        </section>
+
+        <section class="gallery-blessing" aria-label="Ucapan Natal dan firman">
+            <div class="container">
+                <div class="gallery-blessing-card">
+                    <span class="gallery-leaf gallery-leaf-left" aria-hidden="true">❧</span>
+                    <span class="gallery-leaf gallery-leaf-right" aria-hidden="true">❧</span>
+                    <p class="gallery-blessing-kicker">SELAMAT NATAL 2026 &amp; TAHUN BARU 2027</p>
+                    <h2>Terang dan Kemuliaan-Nya</h2>
+                    <blockquote>
+                        <p>“Firman itu telah menjadi daging dan tinggal di antara kita. Kita telah melihat kemuliaan-Nya, yaitu kemuliaan Anak Tunggal Bapa, penuh dengan anugerah dan kebenaran.”</p>
+                        <cite>Yohanes 1:14 (AYT)</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-content" aria-label="Foto kegiatan">
+            <div class="container">
+                <figure class="gallery-photo">
+                    <div class="gallery-photo-frame">
+                        <div class="gallery-photo-ornament" aria-hidden="true"><span>❧</span><span>✦</span><span>❧</span></div>
+                        <img src="../assets/images/foto-muda-mudi-gbi-pinangsori.jpeg" alt="Muda-mudi GBI Pinang Sori berfoto bersama di depan monumen salib">
+                        <div class="gallery-photo-ornament gallery-photo-ornament-bottom" aria-hidden="true"><span>❧</span><span>✦</span><span>❧</span></div>
+                    </div>
+                    <figcaption><span>KENANGAN BERSAMA</span><strong>Kegiatan Muda-Mudi GBI Pinang Sori</strong></figcaption>
+                </figure>
+            </div>
+        </section>
     </main>
-    <script src="../js/script.js"></script>
+
+    <footer class="site-footer">
+        <div class="container footer-inner"><p>© <span id="currentYear"></span> GBI Pinang Sori — Natal Muda-Mudi</p><a href="#mainContent" class="footer-link">Kembali ke atas <i class="bi bi-arrow-up" aria-hidden="true"></i></a></div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
 </body>
 </html>

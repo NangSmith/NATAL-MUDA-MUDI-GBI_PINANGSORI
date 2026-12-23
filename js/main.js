@@ -40,7 +40,7 @@
                             if (element) element.textContent = '00';
                         });
                         countdownWrap.querySelector('p').textContent = 'Hari perayaan telah tiba';
-                        return;
+                        return false;
                     }
                     const totalSeconds = Math.floor(remaining / 1000);
                     const values = {
@@ -53,9 +53,13 @@
                         const element = document.getElementById(id);
                         if (element) element.textContent = String(value).padStart(2, '0');
                     });
+                    return true;
                 };
-                update();
-                window.setInterval(update, 1000);
+                if (update()) {
+                    const intervalId = window.setInterval(() => {
+                        if (!update()) window.clearInterval(intervalId);
+                    }, 1000);
+                }
             }
         }
     }
